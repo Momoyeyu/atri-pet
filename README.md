@@ -6,7 +6,7 @@
 </picture>
 
 <p>
-  <a href="https://github.com/Momoyeyu/atri-pet/releases/tag/v1.0.1"><img alt="release" src="https://img.shields.io/badge/release-v1.0.1-d98b9a?style=for-the-badge"></a>
+  <a href="https://github.com/Momoyeyu/atri-pet/releases/tag/v1.1.0"><img alt="release" src="https://img.shields.io/badge/release-v1.1.0-d98b9a?style=for-the-badge"></a>
   <a href="LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-8296c9?style=for-the-badge"></a>
   <img alt="platform Kimi Work" src="https://img.shields.io/badge/for-Kimi%20Work-a895cf?style=for-the-badge">
 </p>
@@ -15,8 +15,8 @@
 
 <p>
 她会待机、工作、打瞌睡，也会被轻轻拎起。<br>
-持续静止 10 秒会挣扎，松手则跌落并爬起。<br>
-<b>非官方同人桌宠 · 9 组动作 · 65 帧 · MIT</b>
+悬停静止即刻挣扎，挣扎 2 秒后挣脱跌落，松手也会跌落并爬起。<br>
+<b>非官方同人桌宠 · 9 组动作 · 66 帧 · MIT</b>
 </p>
 
 <table>
@@ -48,13 +48,13 @@
 | `failed` | 8 | 松手后的跌落与恢复，单次播放 |
 | `idle_random_1` | 8 | 偶尔打瞌睡再醒来 |
 | `idle_random_2` | 7 | 偶尔整理发饰 |
-| `resisting` | 4 | 持续静止 10 秒后的轻微挣扎，单次播放 |
+| `resisting` | 5 | 拎起后静止不移动时的悬空挣扎，挣扎 2 秒后自动挣脱跌落 |
 
 **没有左右跑步动画。** 拖动由宿主窗口完成，皮肤负责悬挂、挣扎和跌落表现。桌面自由物理移动不在本版本范围内。
 
 ## 🌷 安装
 
-前往 [**v1.0.1 Release**](https://github.com/Momoyeyu/atri-pet/releases/tag/v1.0.1)，下载并解压 `atri-pet-v1.0.1.zip`，或克隆：
+前往 [**v1.1.0 Release**](https://github.com/Momoyeyu/atri-pet/releases/tag/v1.1.0)，下载并解压 `atri-pet-v1.1.0.zip`，或克隆：
 
 ```bash
 git clone https://github.com/Momoyeyu/atri-pet.git
@@ -84,7 +84,7 @@ macOS 使用默认目录；其他环境可指定：
 python3 scripts/enable_atri_drag.py --widgets-root "/path/to/blueprint/widgets"
 ```
 
-完成后隐藏再显示桌宠。拖动角色保持静止约 10 秒即可看到挣扎；松手或挣扎途中松手会进入跌落恢复。开启“减少动态效果”时不播放这些动画。
+完成后隐藏再显示桌宠。左右拖动时悬挂摆动，停住不移动即立刻挣扎，挣扎 2 秒后挣脱跌落并爬起；中途松手也会立即跌落恢复。开启“减少动态效果”时不播放这些动画。
 
 ## 📦 文件结构
 

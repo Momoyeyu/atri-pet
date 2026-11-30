@@ -61,9 +61,9 @@
     },
     "resisting": {
       "row": 8,
-      "frames": 4,
+      "frames": 5,
       "fps": 7,
-      "loop": false
+      "loop": true
     }
   },
   "theme": {
