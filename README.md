@@ -6,7 +6,7 @@
 </picture>
 
 <p>
-  <a href="https://github.com/Momoyeyu/atri-pet/releases/tag/v1.0.0"><img alt="release" src="https://img.shields.io/badge/release-v1.0.0-d98b9a?style=for-the-badge"></a>
+  <a href="https://github.com/Momoyeyu/atri-pet/releases/tag/v1.0.1"><img alt="release" src="https://img.shields.io/badge/release-v1.0.1-d98b9a?style=for-the-badge"></a>
   <a href="LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-8296c9?style=for-the-badge"></a>
   <img alt="platform Kimi Work" src="https://img.shields.io/badge/for-Kimi%20Work-a895cf?style=for-the-badge">
 </p>
@@ -54,7 +54,7 @@
 
 ## 🌷 安装
 
-前往 [**v1.0.0 Release**](https://github.com/Momoyeyu/atri-pet/releases/tag/v1.0.0)，下载并解压 `atri-pet-v1.0.0.zip`，或克隆：
+前往 [**v1.0.1 Release**](https://github.com/Momoyeyu/atri-pet/releases/tag/v1.0.1)，下载并解压 `atri-pet-v1.0.1.zip`，或克隆：
 
 ```bash
 git clone https://github.com/Momoyeyu/atri-pet.git
