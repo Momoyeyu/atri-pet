@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "atri",
+  "name": "ATRI · 亚托莉",
+  "description": "Q 版亚托莉桌宠，支持悬挂拖动、静止挣扎和松手跌落",
+  "spritesheet": "spritesheet.png",
+  "atlas": {
+    "frameWidth": 256,
+    "frameHeight": 288,
+    "columns": 8,
+    "rows": 9
+  },
+  "states": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "fps": 6,
+      "loop": true
+    },
+    "running_left": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true
+    },
+    "running_right": {
+      "row": 2,
+      "frames": 8,
+      "fps": 10,
+      "loop": true
+    },
+    "working": {
+      "row": 3,
+      "frames": 7,
+      "fps": 8,
+      "loop": true
+    },
+    "waiting": {
+      "row": 4,
+      "frames": 7,
+      "fps": 7,
+      "loop": true
+    },
+    "failed": {
+      "row": 5,
+      "frames": 8,
+      "fps": 6,
+      "loop": false
+    },
+    "idle_random_1": {
+      "row": 6,
+      "frames": 8,
+      "fps": 6,
+      "loop": false
+    },
+    "idle_random_2": {
+      "row": 7,
+      "frames": 7,
+      "fps": 6,
+      "loop": false
+    },
+    "resisting": {
+      "row": 8,
+      "frames": 4,
+      "fps": 7,
+      "loop": false
+    }
+  },
+  "theme": {
+    "bubble": {
+      "background": "#6E5B54",
+      "foreground": "#FFFFFF",
+      "border": "#8E7F7A"
+    }
+  },
+  "provenance": {
+    "provider": "image_generation",
+    "summary": "two-board component extraction"
+  }
+}

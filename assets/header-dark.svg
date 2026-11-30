@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">ATRI pet</title>
+  <desc id="desc">A tiny high-performance companion for Kimi Work</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b2c3b"/><stop offset="1" stop-color="#22354a"/></linearGradient></defs>
+  <rect x="8" y="8" width="1184" height="234" rx="36" fill="url(#bg)" stroke="#71586e" stroke-width="2"/>
+  <path d="M115 60l18 22-18 22-18-22z" fill="#91b4e0"/><path d="M145 60l18 22-18 22-18-22z" fill="#91b4e0"/>
+  <text x="78" y="153" fill="#ff929d" font-size="64" font-family="ui-rounded,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="800">A</text>
+  <text x="218" y="116" fill="#f5e9f4" font-size="62" font-family="ui-rounded,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="750">ATRI pet</text>
+  <text x="222" y="164" fill="#d0bad1" font-size="26" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">A tiny high-performance companion for Kimi Work</text>
+  <text x="222" y="205" fill="#b39bad" font-size="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">非官方同人桌宠 · 悬挂拖动 · 静止挣扎 · 松手跌落恢复</text>
+</svg>
